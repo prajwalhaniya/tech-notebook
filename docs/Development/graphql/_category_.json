@@ -1,0 +1,8 @@
+{
+  "label": "GraphQL",
+  "position": 12,
+  "link": {
+    "type": "generated-index",
+    "description": "GraphQL basics with graphql-yoga: schemas, resolvers, mutations, subscriptions, error handling, and the N+1 problem."
+  }
+}

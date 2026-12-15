@@ -1,0 +1,8 @@
+{
+  "label": "gRPC",
+  "position": 13,
+  "link": {
+    "type": "generated-index",
+    "description": "gRPC basics with Node.js: Protocol Buffers, unary and streaming RPCs, status codes, metadata, deadlines, interceptors, and running gRPC in production."
+  }
+}
