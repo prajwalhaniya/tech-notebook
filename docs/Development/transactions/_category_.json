@@ -1,0 +1,8 @@
+{
+  "label": "Transactions",
+  "position": 14,
+  "link": {
+    "type": "generated-index",
+    "description": "Database transactions in a Node.js API with Express, TypeORM, and PostgreSQL: atomic writes, isolation levels, locks, retries, idempotency, and the outbox pattern."
+  }
+}
